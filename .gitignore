@@ -1,0 +1,6 @@
+.pi/
+.env
+.env.*
+auth.json
+__pycache__/
+*.pyc
