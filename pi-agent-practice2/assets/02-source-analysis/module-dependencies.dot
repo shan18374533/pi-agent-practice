@@ -1,0 +1,45 @@
+digraph PiDependencies {
+graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.42, ranksep=0.85, splines=polyline, outputorder=edgesfirst, fontname="DejaVu Sans", label="Pi Agent | Direct internal dependencies\nSolid: runtime dependency   Dashed: development dependency\nArrows point from consumer to dependency", labelloc=t, fontsize=18];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, fontcolor="#1B2B3A", margin="0.18,0.12", penwidth=1.2];
+edge [color="#526579", penwidth=1.15, arrowsize=0.7];
+evals [label="evals\nBehavioral evaluation\n(outside main build)", fillcolor="#F3F4F6", color="#888888", style="rounded,filled,dashed"];
+telemetry [label="telemetry\nObservability contracts", fillcolor="#EDF4F5", color="#56777E"];
+schema [label="schema\nJSON Schema validation", fillcolor="#EDF4F5", color="#56777E"];
+tui [label="tui\nTerminal UI", fillcolor="#EDF4F5", color="#56777E"];
+codemode [label="codemode\nJavaScript sandbox", fillcolor="#EDF4F5", color="#56777E"];
+mcp [label="mcp\nMCP client", fillcolor="#EDF4F5", color="#56777E"];
+{ rank=same; telemetry; schema; tui; codemode; mcp; }
+chord [label="chord\nObject runtime", fillcolor="#E1ECFA", color="#5477A7"];
+ai [label="ai\nUnified LLM API", fillcolor="#E1ECFA", color="#5477A7"];
+{ rank=same; chord; ai; }
+durable [label="durable\nPersistent agent runtime", fillcolor="#E8E4F5", color="#8271A6"];
+agent [label="agent\nStateful agent loop", fillcolor="#E8E4F5", color="#8271A6"];
+{ rank=same; durable; agent; }
+env [label="env\nRemote execution", fillcolor="#F7E9D6", color="#A77A3E"];
+coding_agent [label="coding-agent\nCLI integration", fillcolor="#F7E9D6", color="#A77A3E"];
+{ rank=same; env; coding_agent; }
+chord -> schema;
+chord -> telemetry;
+ai -> schema;
+ai -> telemetry;
+durable -> chord;
+durable -> ai;
+durable -> codemode;
+durable -> schema;
+durable -> telemetry;
+env -> chord;
+env -> durable;
+agent -> ai;
+agent -> schema;
+coding_agent -> agent;
+coding_agent -> ai;
+coding_agent -> codemode;
+coding_agent -> mcp;
+coding_agent -> tui;
+evals -> ai [style=dashed, color="#8A8A8A"];
+evals -> coding_agent [style=dashed, color="#8A8A8A"];
+evals -> env [style=invis, weight=50];
+env -> agent [style=invis, weight=50];
+agent -> chord [style=invis, weight=50];
+chord -> tui [style=invis, weight=50];
+}

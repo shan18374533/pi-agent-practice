@@ -1,0 +1,53 @@
+flowchart TD
+    subgraph L5["Evaluation (outside main build)"]
+        evals["evals"]
+    end
+    subgraph L4["L4 · Integration and remote execution"]
+        env["env"]
+        coding_agent["coding-agent"]
+    end
+    subgraph L3["L3 · Agent runtimes"]
+        durable["durable"]
+        agent["agent"]
+    end
+    subgraph L2["L2 · Model access and object runtime"]
+        chord["chord"]
+        ai["ai"]
+    end
+    subgraph L1["L1 · Independent foundations"]
+        telemetry["telemetry"]
+        schema["schema"]
+        tui["tui"]
+        codemode["codemode"]
+        mcp["mcp"]
+    end
+    chord --> schema
+    chord --> telemetry
+    ai --> schema
+    ai --> telemetry
+    durable --> chord
+    durable --> ai
+    durable --> codemode
+    durable --> schema
+    durable --> telemetry
+    env --> chord
+    env --> durable
+    agent --> ai
+    agent --> schema
+    coding_agent --> agent
+    coding_agent --> ai
+    coding_agent --> codemode
+    coding_agent --> mcp
+    coding_agent --> tui
+    evals -.-> ai
+    evals -.-> coding_agent
+    classDef foundation fill:#edf4f5,stroke:#56777e,color:#163644;
+    classDef service fill:#e1ecfa,stroke:#5477a7,color:#173650;
+    classDef runtime fill:#e8e4f5,stroke:#8271a6,color:#35254d;
+    classDef integration fill:#f7e9d6,stroke:#a77a3e,color:#533a1d;
+    classDef evaluation fill:#f6f6f6,stroke:#888888,color:#333333,stroke-dasharray:5 4;
+    class telemetry,schema,tui,codemode,mcp foundation;
+    class chord,ai service;
+    class durable,agent runtime;
+    class env,coding_agent integration;
+    class evals evaluation;
