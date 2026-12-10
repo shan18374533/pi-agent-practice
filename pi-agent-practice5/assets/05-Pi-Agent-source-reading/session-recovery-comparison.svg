@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">Figure 2. Resume versus new session</title><desc id="desc">The same prompt receives different results depending on whether the previous conversation history is restored.</desc>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#28678C"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#217B68"/></marker><marker id="gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#526779"/></marker><marker id="ochre" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#94631D"/></marker></defs>
+<rect x="0" y="0" width="1500" height="1120" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="42" y="34" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#28678C" font-weight="700" text-anchor="start">PI AGENT  /  PRACTICE 05</text>
+<text x="42" y="75" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#20384D" font-weight="700" text-anchor="start">Figure 2. Resume versus new session</text>
+<text x="42" y="102" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#526779" font-weight="400" text-anchor="start">Same model  |  Same working directory  |  Same prompt  |  No additional tool call observed</text>
+<rect x="300" y="127" width="900" height="83" rx="10" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="750" y="154" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#20384D" font-weight="700" text-anchor="middle">Stage A complete</text>
+<text x="750" y="181" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#20384D" font-weight="400" text-anchor="middle">Pi has read handoff.txt and answered: npm run demo -- --profile river-433552</text>
+<path d="M750 210 V230 H390 V250" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M750 230 H1110 V250" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="255" width="696" height="60" rx="9" fill="#EEF7F2" stroke="#217B68" stroke-width="1"/>
+<text x="60" y="279" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">B1  /  RESUME OLD SESSION</text>
+<text x="60" y="302" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#526779" font-weight="400" text-anchor="start">Restart with -c / --continue</text>
+<rect x="762" y="255" width="696" height="60" rx="9" fill="#F0F6FA" stroke="#28678C" stroke-width="1"/>
+<text x="780" y="279" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">B2  /  START NEW SESSION</text>
+<text x="780" y="302" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#526779" font-weight="400" text-anchor="start">Enter /new</text>
+<path d="M390 315 V332" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M1110 315 V332" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="334" width="696" height="92" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="60" y="361" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">1. Select the saved session</text>
+<text x="60" y="385" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">args.ts: result.continue = true</text>
+<text x="60" y="407" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">main.ts: SessionManager.continueRecent(cwd, sessionDir)</text>
+<rect x="762" y="334" width="696" height="92" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="780" y="361" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">1. Handle the new-session command</text>
+<text x="780" y="385" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">interactive-mode.ts: handleClearCommand()</text>
+<text x="780" y="407" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">await this.runtimeHost.newSession()</text>
+<path d="M390 426 V443" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M1110 426 V443" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="445" width="696" height="116" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="60" y="472" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">2. Read and reconstruct history</text>
+<text x="60" y="496" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">findMostRecentSession() → new SessionManager(...)</text>
+<text x="60" y="518" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">_setSessionFile() → loadEntriesFromFile()</text>
+<text x="60" y="540" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">buildSessionContext() → buildSessionProjection()</text>
+<rect x="762" y="445" width="696" height="116" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="780" y="472" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">2. Initialize a fresh session</text>
+<text x="780" y="496" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">SessionManager.newSession()</text>
+<text x="780" y="518" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">fileEntries = [header]; byId.clear()</text>
+<text x="780" y="540" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">leafId = null; new session ID / JSONL path</text>
+<path d="M390 561 V578" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M1110 561 V578" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="580" width="696" height="86" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="60" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">3. Submit the same README prompt</text>
+<text x="60" y="631" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">AgentSession.prompt() → Agent.prompt()</text>
+<rect x="762" y="580" width="696" height="86" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="780" y="607" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">3. Submit the same README prompt</text>
+<text x="780" y="631" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">AgentSession.prompt() → Agent.prompt()</text>
+<path d="M390 666 V683" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M1110 666 V683" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="685" width="696" height="186" rx="8" fill="#EEF7F2" stroke="#C9D6DF" stroke-width="1"/>
+<text x="60" y="712" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">4. Conversation messages for model request</text>
+<text x="60" y="736" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">A / user: request to read handoff.txt</text>
+<text x="60" y="758" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">A / assistant: toolCall(read)</text>
+<text x="60" y="780" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">A / toolResult: startup command (river-433552)</text>
+<text x="60" y="802" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">A / assistant: final answer with startup command</text>
+<text x="60" y="824" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">B1 / user: new README prompt</text>
+<rect x="762" y="685" width="696" height="186" rx="8" fill="#F0F6FA" stroke="#C9D6DF" stroke-width="1"/>
+<text x="780" y="712" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">4. Conversation messages for model request</text>
+<text x="780" y="736" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">B2 / user: new README prompt</text>
+<text x="780" y="758" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start"></text>
+<text x="780" y="780" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">No Stage A user message, tool call,</text>
+<text x="780" y="802" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">tool result or assistant answer.</text>
+<path d="M390 871 V888" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<path d="M1110 871 V888" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<rect x="42" y="890" width="696" height="86" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="60" y="917" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#217B68" font-weight="700" text-anchor="start">5. Observed response</text>
+<text x="60" y="941" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">npm run demo -- --profile river-433552</text>
+<text x="60" y="963" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">No new read tool call observed.</text>
+<rect x="762" y="890" width="696" height="86" rx="8" fill="#FFFFFF" stroke="#C9D6DF" stroke-width="1"/>
+<text x="780" y="917" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#28678C" font-weight="700" text-anchor="start">5. Observed response</text>
+<text x="780" y="941" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">Reports that the startup command is missing.</text>
+<text x="780" y="963" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">No new read tool call observed.</text>
+<rect x="42" y="997" width="1416" height="81" rx="8" fill="#F4F7FA" stroke="#D5DFE7" stroke-width="1"/>
+<text x="60" y="1025" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="start">Shared model request pipeline</text>
+<text x="60" y="1049" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" font-weight="400" text-anchor="start">createContextSnapshot() → runAgentLoop() → convertToLlm() → streamFunction() → buildParams()</text>
+<text x="60" y="1070" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#526779" font-weight="400" text-anchor="start">Only conversation history is compared here; both sessions may still include system instructions and tool definitions.</text>
+<text x="42" y="1102" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#526779" font-weight="400" text-anchor="start">Session creation and restoration are shown across the runtime boundary; intermediate runtime wiring is grouped.</text>
+</svg>

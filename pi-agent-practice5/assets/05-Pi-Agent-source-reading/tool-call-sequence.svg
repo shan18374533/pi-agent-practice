@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1520" viewBox="0 0 1800 1520" role="img" aria-labelledby="title desc">
+<title id="title">Figure 1. Single interaction: source-level sequence</title><desc id="desc">A single user prompt causes two model requests with a local streaming read between them. The interaction layer renders response events.</desc>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#28678C"/></marker><marker id="green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#217B68"/></marker><marker id="gray" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#526779"/></marker><marker id="ochre" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#94631D"/></marker></defs>
+<rect x="0" y="0" width="1800" height="1520" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="36" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#28678C" font-weight="700" text-anchor="start">PI AGENT  /  PRACTICE 05</text>
+<text x="44" y="77" font-family="Arial, Helvetica, sans-serif" font-size="32" fill="#20384D" font-weight="700" text-anchor="start">Figure 1. Single interaction: source-level sequence</text>
+<text x="44" y="104" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#526779" font-weight="400" text-anchor="start">Observed task: read handoff.txt  |  One tool invocation  |  Two model requests inferred from the source and trace</text>
+<rect x="1110" y="120" width="405" height="43" rx="8" fill="#DCECF4" stroke="none" stroke-width="1"/>
+<text x="1312" y="147" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#28678C" font-weight="700" text-anchor="middle">MODEL REQUEST LAYER</text>
+<rect x="22.0" y="174" width="166" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="105" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">User</text>
+<text x="105" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">Terminal input</text>
+<path d="M105 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<rect x="273.0" y="174" width="274" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="410" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">Interaction &amp; session</text>
+<text x="410" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">coding-agent</text>
+<path d="M410 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<rect x="671.0" y="174" width="268" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="805" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">Agent execution</text>
+<text x="805" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">agent</text>
+<path d="M805 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<rect x="1100.0" y="174" width="180" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="1190" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">API adapter</text>
+<text x="1190" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">openai-completions</text>
+<path d="M1190 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<rect x="1343.5" y="174" width="183" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="1435" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">Remote model</text>
+<text x="1435" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">DeepSeek</text>
+<path d="M1435 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<rect x="1595.0" y="174" width="190" height="57" rx="8" fill="#E8EFF5" stroke="#C2D1DE" stroke-width="1"/>
+<text x="1690" y="197" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#20384D" font-weight="700" text-anchor="middle">Read tool</text>
+<text x="1690" y="217" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#526779" font-weight="400" text-anchor="middle">Local filesystem</text>
+<path d="M1690 231 V1460" fill="none" stroke="#B2C0CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<path d="M105 268 H410" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="257.5" y="258" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Submit prompt</text>
+<rect x="245" y="285" width="355" height="100" rx="8" fill="#F0F6FA" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="245" y="285" width="4" height="100" rx="2" fill="#28678C" stroke="none" stroke-width="1"/>
+<text x="260" y="308" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#28678C" font-weight="700" text-anchor="start">Input entry · interactive-mode.ts</text>
+<text x="260" y="330" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">defaultEditor.onSubmit</text>
+<text x="260" y="350" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">onInputCallback(text) → getUserInput()</text>
+<text x="260" y="370" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">session.prompt(userInput)</text>
+<path d="M410 415 H805" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="607.5" y="386" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">AgentSession._startRun()</text>
+<text x="607.5" y="405" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">await this.agent.prompt(messages)</text>
+<rect x="630" y="430" width="365" height="90" rx="8" fill="#F0F6FA" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="630" y="430" width="4" height="90" rx="2" fill="#28678C" stroke="none" stroke-width="1"/>
+<text x="645" y="453" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#28678C" font-weight="700" text-anchor="start">Agent startup · agent.ts</text>
+<text x="645" y="475" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">prompt() → runPromptMessages()</text>
+<text x="645" y="495" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">runAgentLoop() → runLoop()</text>
+<text x="645" y="515" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">Merge history and new input</text>
+<path d="M805 550 H1190" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="997.5" y="521" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">streamAssistantResponse()</text>
+<text x="997.5" y="540" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">streamFunction(model, llmContext, ...)</text>
+<path d="M1190 596 H1435" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="1312.5" y="567" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">buildParams()</text>
+<text x="1312.5" y="586" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">chat.completions.create()</text>
+<path d="M1435 642 H1190" fill="none" stroke="#526779" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<text x="1312.5" y="632" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Streaming tool-call deltas</text>
+<path d="M1190 688 H805" fill="none" stroke="#526779" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<text x="997.5" y="678" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="16" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">AssistantMessage: toolCall(read)</text>
+<rect x="590" y="704" width="455" height="70" rx="8" fill="#F0F6FA" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="590" y="704" width="4" height="70" rx="2" fill="#28678C" stroke="none" stroke-width="1"/>
+<text x="605" y="727" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#28678C" font-weight="700" text-anchor="start">Agent tool dispatch · agent-loop.ts</text>
+<text x="605" y="749" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">executeToolCalls() → executePreparedToolCall()</text>
+<text x="605" y="769" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">prepared.tool.execute(...)</text>
+<path d="M805 808 H1690" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<text x="1247.5" y="798" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">execute(..., { path: &quot;handoff.txt&quot; }, ...)</text>
+<rect x="1222" y="825" width="537" height="112" rx="8" fill="#EEF7F2" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="1222" y="825" width="4" height="112" rx="2" fill="#217B68" stroke="none" stroke-width="1"/>
+<text x="1237" y="848" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#217B68" font-weight="700" text-anchor="start">Text file · core/tools/read.ts</text>
+<text x="1237" y="870" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">resolveReadPathAsync(path, cwd)</text>
+<text x="1237" y="890" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">selectLinesFromStream(ops.createReadStream(...))</text>
+<text x="1237" y="910" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">readLocalFileChunks(): fsOpen(path, &quot;r&quot;)</text>
+<text x="1237" y="930" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">handle.createReadStream({ end, autoClose: false })</text>
+<path d="M1690 965 H805" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#green)"/>
+<text x="1247.5" y="955" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="17" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">resolve({ content, details })</text>
+<rect x="579" y="981" width="475" height="90" rx="8" fill="#EEF7F2" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="579" y="981" width="4" height="90" rx="2" fill="#217B68" stroke="none" stroke-width="1"/>
+<text x="594" y="1004" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#217B68" font-weight="700" text-anchor="start">Tool result added / next turn · agent-loop.ts</text>
+<text x="594" y="1026" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">createToolResultMessage() → role: &quot;toolResult&quot;</text>
+<text x="594" y="1046" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">emitToolResultMessage() → message_end</text>
+<text x="594" y="1066" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" font-weight="400" text-anchor="start">currentContext.messages.push(result)</text>
+<path d="M805 1112 H1190" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="997.5" y="1083" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">streamAssistantResponse() → streamFunction()</text>
+<text x="997.5" y="1102" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">[P4] Model request; context now includes tool result</text>
+<path d="M1190 1158 H1435" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="1312.5" y="1148" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">chat.completions.create()</text>
+<path d="M1435 1202 H1190" fill="none" stroke="#526779" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<text x="1312.5" y="1192" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="14" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Streaming text deltas</text>
+<path d="M1190 1246 H805" fill="none" stroke="#526779" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#gray)"/>
+<text x="997.5" y="1236" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">AssistantMessage: final text</text>
+<path d="M805 1293 H410" fill="none" stroke="#28678C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#blue)"/>
+<text x="607.5" y="1264" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">processEvents() → _handleAgentEvent()</text>
+<text x="607.5" y="1283" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">message_update / message_end → _emit()</text>
+<rect x="218" y="1310" width="420" height="91" rx="8" fill="#F0F6FA" stroke="#C8D7E1" stroke-width="1"/>
+<rect x="218" y="1310" width="4" height="91" rx="2" fill="#28678C" stroke="none" stroke-width="1"/>
+<text x="233" y="1333" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#28678C" font-weight="700" text-anchor="start">UI rendering · interactive-mode.ts</text>
+<text x="233" y="1355" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">session.subscribe() → handleEvent()</text>
+<text x="233" y="1375" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">streamingComponent.updateContent(...)</text>
+<text x="233" y="1395" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" font-weight="400" text-anchor="start">ui.requestRender()</text>
+<path d="M410 1430 H105" fill="none" stroke="#217B68" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#green)"/>
+<text x="257.5" y="1420" text-anchor="middle" font-family="Consolas, Liberation Mono, monospace" font-size="15" fill="#20384D" stroke="white" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Display final answer</text>
+<text x="44" y="1476" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#217B68" font-weight="700" text-anchor="start">Final reply: npm run demo -- --profile river-433552</text>
+<text x="44" y="1501" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#526779" font-weight="400" text-anchor="start">Same-layer steps are grouped. Response events also occur during the first model request. Adapter dispatch internals are condensed.</text>
+</svg>
